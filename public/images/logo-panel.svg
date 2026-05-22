@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Panel logo: uses the uploaded aki.png as icon and displays 'Trendy Wear' text -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40" role="img" aria-label="Trendy Wear">
+  <title>Trendy Wear</title>
+  <!-- icon (PNG located in same folder: aki.png) -->
+  <image href="aki.png" x="0" y="0" width="36" height="36" preserveAspectRatio="xMidYMid slice" />
+  <!-- text -->
+  <text x="46" y="24" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#222222" font-weight="700">Trendy Wear</text>
+</svg>
